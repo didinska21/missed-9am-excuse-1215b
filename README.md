@@ -15,6 +15,13 @@ characters, judged pairwise by the house judge.
 107 of 120 characters. No alarm clock, no traffic, no oversleeping — just a
 stale meeting link and six confident minutes of presenting to nobody.
 
+## Why it works
+
+The excuse is sendable as-is: a real morning mistake (yesterday's meeting
+link), a specific duration (six minutes), and the punch lands in the final
+clause — the presentation happened, the audience never existed. It dodges
+the worn standards the brief warns against and needs no explanation.
+
 ## Run
 
 ```sh
